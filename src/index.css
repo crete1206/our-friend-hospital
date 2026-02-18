@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import "flowbite-react/plugin/tailwindcss";
+@source "../.flowbite-react/class-list.json";
+
+nav button {
+  color:aliceblue;
+}
+body{
+  font-family: Roboto, Helvetica-neue,Helvetica, sans-serif;
+}
+h1, h2, h3, h4, h5, h6{
+  font-family: Lato, sans-serif;
+}
