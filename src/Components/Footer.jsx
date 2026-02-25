@@ -9,7 +9,7 @@ import lightlogo from "../assets/ourfriend-light.png";
 
 const Footer = () => {
   return (
-    <footer className="bg-black text-white  mt-16">
+    <footer className="bg-black text-white  ">
       <div className="container mx-auto py-12 px-6 grid md:grid-cols-4 gap-8">
         <section>
           <img src={lightlogo} className="h-20 " alt="light logo" />
