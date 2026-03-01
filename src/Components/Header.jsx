@@ -30,18 +30,18 @@ function Header() {
           <img src={logo} className="mr-3 h-8 sm:h-9" alt="Our Friend" />
         </NavbarBrand>
         <NavbarToggle />
-        <NavbarCollapse>
+        <NavbarCollapse className="menu">
           <NavbarLink as={Link} to="/" active={isActive("/")}>
             Home
           </NavbarLink>
           <Dropdown inline label="About" >
-            <DropdownItem as={Link} to="/about" active={isActive("/about")}>
+            <DropdownItem as={Link} to="/about" className={isActive("/about") ? "bg-blue-50 text-blue-600" : ""}>
               About Us
             </DropdownItem>
-            <DropdownItem as={Link} to="/about">
+            <DropdownItem as={Link} to="/founder" className={isActive("/founder") ? "bg-blue-50 text-blue-600" : ""}>
               Founder
             </DropdownItem>
-            <DropdownItem as={Link} to="/about">
+            <DropdownItem as={Link} to="/team" className={isActive("/team") ? "bg-blue-50 text-blue-600" : ""}>
               Medical Team
             </DropdownItem>
           </Dropdown>
@@ -49,7 +49,12 @@ function Header() {
           <NavbarLink as={Link} to="/services" active={isActive("/services")}>Services</NavbarLink>
           <NavbarLink as={Link} to="/news" active={isActive("/news")}>News</NavbarLink>
           <NavbarLink as={Link} to="/contact" active={isActive("/contact")}>Contact</NavbarLink>
-          <NavbarLink to="/appointment" className="inline-block bg-amber-600 hover:bg-blue-500 rounded px-6 py-4">Book an Appointment</NavbarLink>
+          <Link
+            to="/appointment"
+            className="px-4 py-2 font-semibold text-white bg-amber-600 rounded-lg shadow-md hover:bg-blue-700 transition"
+          >
+            Book an Appointment
+          </Link>
         </NavbarCollapse>
       </Navbar>
     </>

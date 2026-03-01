@@ -6,6 +6,7 @@ import About from './Pages/About'
 import Contact from './Pages/Contact'
 import News from './Pages/News'
 import Services from './Pages/Services'
+import Appointment from './Pages/Appointment'
 import Team from './Pages/Team'
 import Careers from './Pages/Careers'
 import HMO from './Pages/HMO'
@@ -45,6 +46,7 @@ if (loading) {
     <Route path='/contact' element ={<Contact />} />
     <Route path='/news' element ={<News />} />
     <Route path='/services' element ={<Services />} />
+    <Route path='/appointment' element ={<Appointment />} />  
     <Route path='/team' element ={<Team />} />
     <Route path='/careers' element ={<Careers />} />
     <Route path='/hmo' element ={<HMO />} />
