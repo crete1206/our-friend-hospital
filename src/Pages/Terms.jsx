@@ -8,10 +8,10 @@ const TermsAndClinic = () => {
     <>
     <PageBanner title={"Terms & Privacy"} image={term} />
     <div className="px-6 lg:px-20 py-16 bg-gray-50">
-      <div className="flex flex-col lg:flex-row gap-16">
+      <div className="flex flex-col lg:flex-row gap-12 max-w-7xl mx-auto">
 
         {/* ================= FIRST SECTION (TERMS & PRIVACY) ================= */}
-        <div className="lg:w-1/2 bg-white p-10 rounded-2xl shadow-lg lg:overflow-y-auto lg:max-h-[900px]">
+        <div className="flex-1 bg-white p-10 rounded-2xl shadow-lg ">
 
           <h2 className="text-3xl font-bold text-blue-700 mb-4">
             Terms & Privacy Policy
@@ -120,7 +120,7 @@ const TermsAndClinic = () => {
         </div>
 
         {/* ================= SECOND SECTION (HEART OF CLINIC) ================= */}
-        <div className="lg:w-1/2 space-y-10">
+        <div className="w-full lg:w-[35%] shrink-0 space-y-10">
 
           {/* Founder Card */}
           <div className="bg-white p-8 rounded-2xl shadow-lg text-center">
