@@ -3,11 +3,13 @@ import Header from './Components/Header'
 import Footer from './Components/Footer'
 import Home from './Pages/Home'
 import About from './Pages/About'
+import Founder from './Pages/Founder'
 import Contact from './Pages/Contact'
 import News from './Pages/News'
 import Services from './Pages/Services'
 import Appointment from './Pages/Appointment'
 import Team from './Pages/Team'
+
 import Careers from './Pages/Careers'
 import HMO from './Pages/HMO'
 import Terms from './Pages/Terms'
@@ -48,6 +50,7 @@ if (loading) {
     <Route path='/services' element ={<Services />} />
     <Route path='/appointment' element ={<Appointment />} />  
     <Route path='/team' element ={<Team />} />
+    <Route path='/founder' element ={<Founder />} />
     <Route path='/careers' element ={<Careers />} />
     <Route path='/hmo' element ={<HMO />} />
     <Route path='/terms' element ={<Terms />} />
