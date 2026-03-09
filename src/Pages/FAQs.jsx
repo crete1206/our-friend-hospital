@@ -1,11 +1,16 @@
 import React from 'react'
+import FaqImg from "../assets/about-us.jpg.jpeg"
+import FaqFrequently from '../components/FaqFrequently'
+import PageBanner from '../components/PageBanner'
 
-const FAQs = () => {
+
+const Faq = () => {
   return (
     <div>
-      FAQs page
+      <PageBanner  title={"FAQs"} image={FaqImg} />
+      <FaqFrequently />
     </div>
   )
 }
 
-export default FAQs
+export default Faq
