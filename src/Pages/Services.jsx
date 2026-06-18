@@ -1,6 +1,6 @@
 import { useState } from "react";
 import banner from "../assets/about-us.jpg.jpeg";
-import PageBanner from "../components/PageBanner";
+import PageBanner from "../Components/PageBanner";
 
 export default function OurServices() {
   const services = [

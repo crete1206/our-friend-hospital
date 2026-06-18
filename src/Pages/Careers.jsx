@@ -2,7 +2,7 @@ import React from "react";
 
 import about from "../assets/about-us.jpg.jpeg";
 import cmd from "../assets/team/Muhammed-isa.jpg";
-import PageBanner from "../components/PageBanner";
+import PageBanner from "../Components/PageBanner";
 
 const Career = () => {
   return (

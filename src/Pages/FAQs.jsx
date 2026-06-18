@@ -1,7 +1,7 @@
 import React from 'react'
 import FaqImg from "../assets/about-us.jpg.jpeg"
-import FaqFrequently from '../components/FaqFrequently'
-import PageBanner from '../components/PageBanner'
+import FaqFrequently from '../Components/FaqFrequently'
+import PageBanner from '../Components/PageBanner'
 
 
 const Faq = () => {

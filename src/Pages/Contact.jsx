@@ -1,5 +1,5 @@
 import React from 'react'
-import PageBanner from '../components/PageBanner'
+import PageBanner from '../Components/PageBanner'
 import contactImg from '../assets/cointact.jpg.jpeg'
 
 

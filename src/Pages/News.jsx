@@ -1,6 +1,6 @@
 import { useState } from "react";
 import about from "../assets/about-us.jpg.jpeg";
-import PageBanner from "../components/PageBanner";
+import PageBanner from "../Components/PageBanner";
 
 export default function BlogNews() {
   const [activeTab, setActiveTab] = useState("blog");

@@ -3,7 +3,7 @@ import founderImg from "../assets/team/Muhammed-isa.jpg"; // Add founder image i
 import { FaStethoscope, FaAward, FaHeart } from "react-icons/fa";
 import { Link } from "react-router-dom";
 import signature from "../assets/signature-isa.png"
-import PageBanner from "../components/PageBanner";
+import PageBanner from "../Components/PageBanner";
 import founderbanner from "../assets/team/founder-banner.jpg";
 
 const Founder = () => {

@@ -1,6 +1,6 @@
 import React from "react";
 import teamBanner from "../assets/team/team-banner.jpg";
-import PageBanner from "../components/PageBanner";
+import PageBanner from "../Components/PageBanner";
 import isaMuhammed from "../assets/team/Muhammed-isa.jpg";
 import akinTunde from "../assets/team/DrAkintundeClement.jpg";
 import DrOmonayinFemi from "../assets/team/DrOmonayinFemi.jpg";

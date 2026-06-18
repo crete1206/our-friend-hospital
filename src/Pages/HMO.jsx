@@ -2,7 +2,7 @@ import React from "react";
 
 import about from "../assets/about-us.jpg.jpeg";
 import { FaCheckCircle, FaPhoneAlt } from "react-icons/fa";
-import PageBanner from "../components/PageBanner";
+import PageBanner from "../Components/PageBanner";
 
 const Hmo = () => {
   const hmoList = [
